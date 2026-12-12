@@ -1,0 +1,31 @@
+{
+  "fonte": "NASA POWER, temporal daily point, community AG",
+  "url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M,T2M_MAX,T2M_MIN,RH2M,WS2M,ALLSKY_SFC_SW_DWN,PRECTOTCORR,T2MDEW,QV2M&community=AG&longitude=-38.708&latitude=-4.225&start=20150101&end=20241231&format=JSON",
+  "latitude": -4.225,
+  "longitude": -38.708,
+  "periodo": [
+    "20150101",
+    "20241231"
+  ],
+  "parametros": [
+    "T2M",
+    "T2M_MAX",
+    "T2M_MIN",
+    "RH2M",
+    "WS2M",
+    "ALLSKY_SFC_SW_DWN",
+    "PRECTOTCORR",
+    "T2MDEW",
+    "QV2M"
+  ],
+  "baixado_em_utc": "2026-12-11T23:37:08.601237+00:00",
+  "unidades": {
+    "T2M/T2M_MAX/T2M_MIN/T2MDEW": "graus Celsius a 2 m",
+    "RH2M": "% (umidade relativa media diaria a 2 m)",
+    "WS2M": "m/s (vento medio diario a 2 m)",
+    "ALLSKY_SFC_SW_DWN": "MJ/m2/dia (radiacao solar incidente, ceu real)",
+    "PRECTOTCORR": "mm/dia (precipitacao corrigida)",
+    "QV2M": "g/kg (umidade especifica a 2 m)"
+  },
+  "fill_value": -999
+}

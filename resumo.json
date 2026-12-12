@@ -1,0 +1,88 @@
+{
+  "n_dias": 3653,
+  "esperado": 3653,
+  "lacunas": {
+    "T2M": 0,
+    "T2M_MAX": 0,
+    "T2M_MIN": 0,
+    "RH2M": 0,
+    "WS2M": 0,
+    "ALLSKY_SFC_SW_DWN": 0,
+    "PRECTOTCORR": 0,
+    "T2MDEW": 0,
+    "QV2M": 0
+  },
+  "et0_fao56": {
+    "media": 4.94391563347912,
+    "min": 1.5875102000036558,
+    "max": 8.282984426472105,
+    "p1": 2.3874482696490698,
+    "p99": 7.331350376253738
+  },
+  "melhor_modelo": "C2 temperatura e UR | XGBoost",
+  "metricas_teste": [
+    {
+      "cenario": "C2 temperatura e UR",
+      "modelo": "XGBoost",
+      "n": 731,
+      "rmse": 0.42254458863545863,
+      "mae": 0.3181012489614832,
+      "r2": 0.893845668675262,
+      "mbe": 0.016556205288669013
+    },
+    {
+      "cenario": "C2 temperatura e UR",
+      "modelo": "Random Forest",
+      "n": 731,
+      "rmse": 0.43100841504732845,
+      "mae": 0.322604864256644,
+      "r2": 0.8895504045652252,
+      "mbe": 0.018773525800855402
+    },
+    {
+      "cenario": "C2 temperatura e UR",
+      "modelo": "Ridge",
+      "n": 731,
+      "rmse": 0.45397197577190407,
+      "mae": 0.34735918132699956,
+      "r2": 0.8774676623785402,
+      "mbe": 0.05377833306479754
+    },
+    {
+      "cenario": "C1 temperatura",
+      "modelo": "XGBoost",
+      "n": 731,
+      "rmse": 0.5052505456388007,
+      "mae": 0.3831088888065795,
+      "r2": 0.8482229131348421,
+      "mbe": 0.07928682030699959
+    },
+    {
+      "cenario": "C1 temperatura",
+      "modelo": "Random Forest",
+      "n": 731,
+      "rmse": 0.5121512862748547,
+      "mae": 0.3915552191619122,
+      "r2": 0.8440486401174071,
+      "mbe": 0.09089634322781888
+    },
+    {
+      "cenario": "C1 temperatura",
+      "modelo": "Ridge",
+      "n": 731,
+      "rmse": 0.532219155706607,
+      "mae": 0.40882332493346746,
+      "r2": 0.831587767137375,
+      "mbe": 0.11855131029147954
+    },
+    {
+      "cenario": "Baseline empirico",
+      "modelo": "Hargreaves-Samani",
+      "n": 731,
+      "rmse": 0.7550841759226747,
+      "mae": 0.6168175981628592,
+      "r2": 0.661012746338925,
+      "mbe": -0.3910898764551132
+    }
+  ]
+}

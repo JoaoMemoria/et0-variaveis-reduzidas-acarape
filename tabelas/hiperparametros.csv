@@ -1,0 +1,7 @@
+cenario,modelo,melhores_parametros,rmse_validacao_temporal,n_treino,n_teste
+C1 temperatura,Ridge,"{""modelo__alpha"": ""100.0""}",0.5044380477973078,2922,731
+C1 temperatura,Random Forest,"{""max_depth"": ""10"", ""min_samples_leaf"": ""5""}",0.5020277523472381,2922,731
+C1 temperatura,XGBoost,"{""max_depth"": ""3"", ""min_child_weight"": ""1"", ""reg_lambda"": ""5.0""}",0.5116564273834229,2922,731
+C2 temperatura e UR,Ridge,"{""modelo__alpha"": ""10.0""}",0.44064538361168637,2919,731
+C2 temperatura e UR,Random Forest,"{""max_depth"": ""None"", ""min_samples_leaf"": ""2""}",0.420998943791821,2919,731
+C2 temperatura e UR,XGBoost,"{""max_depth"": ""3"", ""min_child_weight"": ""3"", ""reg_lambda"": ""5.0""}",0.42117236852645873,2919,731
